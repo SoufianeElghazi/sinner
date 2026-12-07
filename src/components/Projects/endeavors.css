@@ -61,7 +61,7 @@
 .mobile-apps { text-align: left; }
 .mobile-apps-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 1rem;
 }
 .mobile-app {
@@ -76,7 +76,6 @@
   background: linear-gradient(150deg, var(--app-tint), var(--paper) 50%);
 }
 .mobile-app--hsebli { --app-tint: #e7e5f2; }
-.mobile-app--weather { --app-tint: #e0edf2; }
 .mobile-app-header { display: flex; align-items: center; gap: .8rem; }
 .mobile-app-header img { flex-shrink: 0; border-radius: 16px; object-fit: cover; }
 .mobile-app-header .eyebrow { font-size: .62rem; letter-spacing: .12em; }

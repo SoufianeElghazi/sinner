@@ -5,11 +5,9 @@ import { AiOutlineArrowUp, AiOutlineGlobal } from "react-icons/ai";
 import { SiAndroid } from "react-icons/si";
 import fikraIcon from "../../Assets/mobile-apps/fikra.webp";
 import hsebliIcon from "../../Assets/mobile-apps/hsebli.webp";
-import weatherIcon from "../../Assets/mobile-apps/scene-weather.webp";
 import fikraQr from "../../Assets/mobile-apps/fikra-android.svg";
 import hsebliAndroidQr from "../../Assets/mobile-apps/hsebli-android.svg";
 import hsebliWebQr from "../../Assets/mobile-apps/hsebli-web.svg";
-import weatherQr from "../../Assets/mobile-apps/scene-weather-android.svg";
 
 const apps = [
   {
@@ -26,12 +24,6 @@ const apps = [
       { label: "Android beta", detail: "Google Play testing", href: "https://play.google.com/apps/testing/com.hsebli.app", qr: hsebliAndroidQr },
       { label: "Web app", detail: "Works in Safari", href: "https://hsebli.com/", qr: hsebliWebQr, web: true },
     ],
-  },
-  {
-    name: "Scene Weather", category: "Atmospheric forecasts", theme: "weather", icon: weatherIcon,
-    description: "See the forecast through illustrated scenes that change with the weather.",
-    note: "Android only",
-    links: [{ label: "Android beta", detail: "Google Play testing", href: "https://play.google.com/apps/testing/com.sceneweather.app", qr: weatherQr }],
   },
 ];
 
