@@ -2,7 +2,7 @@ import React from "react";
 import { Container, Row, Col } from "react-bootstrap";
 import { AiFillGithub } from "react-icons/ai";
 import { FaLinkedinIn,FaMedium  } from "react-icons/fa";
-import { SiUpwork,SiFiverr,SiBuymeacoffee,SiFreelancer,SiLeetcode, SiMicrosoftoutlook, SiGmail,SiReddit,SiX,SiInstagram,SiWhatsapp,SiYoutube,SiIndeed } from "react-icons/si";
+import { SiUpwork,SiFiverr,SiBuymeacoffee,SiFreelancer,SiLeetcode, SiMicrosoftoutlook, SiGmail,SiReddit,SiX,SiWhatsapp,SiYoutube,SiIndeed } from "react-icons/si";
 
 
 const Detaills = () => {
@@ -65,16 +65,7 @@ const Detaills = () => {
                         <SiGmail />
                         </a>
                     </li>
-                    <li className="social-icons">
-                        <a
-                        href="https://www.instagram.com/elghazi_soufiane/"
-                        target="_blank"
-                        rel="noreferrer"
-                        className="icon-colour  home-social-icons"
-                        >
-                        <SiInstagram />
-                        </a>
-                    </li>
+
                     <li className="social-icons">
                         <a
                         href="https://x.com/elghazisoufian5"
@@ -227,16 +218,7 @@ const Detaills = () => {
                         <SiGmail />
                         </a>
                     </li>
-                    <li className="social-icons">
-                        <a
-                        href="https://www.instagram.com/elghazi_soufiane/"
-                        target="_blank"
-                        rel="noreferrer"
-                        className="icon-colour  home-social-icons"
-                        >
-                        <SiInstagram />
-                        </a>
-                    </li>
+
                     <li className="social-icons">
                         <a
                         href="https://x.com/elghazisoufian5"
